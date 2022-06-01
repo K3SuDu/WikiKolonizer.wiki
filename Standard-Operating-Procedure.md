@@ -1,4 +1,4 @@
-=== Standard Operating Procedures  === 
+# === Standard Operating Procedures  === 
 
 These are standard operating procedures that are generally followed in Kolonizer. Think of these as the first step in developing the culture of the  Real Estate IT organization
 
