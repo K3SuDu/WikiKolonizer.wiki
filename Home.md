@@ -16,3 +16,5 @@ Welcome to the WikiKolonizer wiki!
 [[1240]]
 
 [[CCB|Change Control Board]]
+
+[[Khusro]]
